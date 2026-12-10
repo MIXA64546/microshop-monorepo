@@ -10,7 +10,7 @@ on:
 # 2. Задачи (Jobs)
 jobs:
   check-quality:
-    runs-on: ubuntu-latest # Арендуем виртуальную машину Linux
+    runs-on: ubuntu-24.04 # ИСПРАВЛЕНО ТУТ: вместо ubuntu-latest
 
     steps:
     # Шаг А: Скачиваем наш код из репозитория
